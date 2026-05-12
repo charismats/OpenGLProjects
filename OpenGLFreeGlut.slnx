@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OpenGLFreeGlut/OpenGLFreeGlut.vcxproj" Id="55f6cb6b-f2a5-40dc-98b8-6aa3bf6d46bf" />
+</Solution>
