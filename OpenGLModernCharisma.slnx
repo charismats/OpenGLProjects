@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OpenGLModernCharisma/OpenGLModernCharisma.vcxproj" Id="500c412f-37fe-4496-b25f-c52ae8c4de63" />
+</Solution>
